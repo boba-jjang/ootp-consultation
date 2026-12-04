@@ -126,6 +126,17 @@
           "max_length": 1000,
           "name": "context",
           "type": "string"
+        },
+        {
+          "arg_map": {
+            "flag": "--qa-runs",
+            "style": "flag_equals"
+          },
+          "default": "",
+          "description": "Run IDs of finished qa.task_test runs, separated by '|' (at most 4); their screenshots are shown with the question, each titled with its run ID.",
+          "max_length": 200,
+          "name": "qa_runs",
+          "type": "string"
         }
       ],
       "repository": "project",
